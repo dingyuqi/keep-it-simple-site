@@ -7,9 +7,10 @@ export const zhNavbar = defineNavbarConfig([
         text: "系列文章",
         icon: "flat-color-icons:folder",
         items: [
-            { text: "数据挖掘", link: "/dataMining/", icon: "flat-color-icons:combo-chart" },
-            { text: "论文笔记", link: "/paperNote/", icon: "flat-color-icons:library" },
-            { text: "编程设计", link: "/designModel/", icon: "flat-color-icons:command-line" },
+            { text: "全部专栏", link: "/series/", icon: "lucide:library-big" },
+            { text: "数据挖掘", link: "/series/data-mining/", icon: "flat-color-icons:combo-chart" },
+            { text: "DGFD 论文笔记", link: "/series/dgfd/", icon: "flat-color-icons:library" },
+            { text: "设计原则", link: "/series/design-principles/", icon: "flat-color-icons:command-line" },
         ]
     },
     {

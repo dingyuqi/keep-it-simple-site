@@ -3,6 +3,8 @@ title: 数据挖掘导论前言
 icon: material-symbols:info-outline-rounded
 createTime: 2024/04/30 18:30:00
 permalink: /dataMining/
+series: data-mining
+seriesOrder: 1
 aside: false
 readingTime: false
 comment: false

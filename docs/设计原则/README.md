@@ -2,6 +2,8 @@
 title: 面向对象设计的七大设计原则
 createTime: 2024/09/20 15:23:51
 permalink: /designModel/
+series: design-principles
+seriesOrder: 1
 aside: false
 readingTime: false
 comment: false

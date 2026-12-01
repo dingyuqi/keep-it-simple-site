@@ -1,6 +1,7 @@
 import { defineThemeConfig } from 'vuepress-theme-plume'
 import { enNavbar, zhNavbar } from './navbar'
 import { enCollections, zhCollections } from './collections'
+import { zhSeries } from './series'
 
 /**
  * @see https://theme-plume.vuejs.press/config/basic/
@@ -32,6 +33,7 @@ export default defineThemeConfig({
             collections: [
                 ...zhCollections
             ],
+            series: zhSeries,
         },
         '/en/': {
             navbar: enNavbar,
@@ -44,4 +46,5 @@ export default defineThemeConfig({
     readAid: 'mask',
     linkPreview: true,
     relatedPosts: true,
+    readerPreferences: true,
 })
